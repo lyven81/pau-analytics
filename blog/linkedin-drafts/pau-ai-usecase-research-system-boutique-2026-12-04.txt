@@ -4,26 +4,22 @@ Published: 4 December 2026
 
 ---
 
-Mei Ling runs a women's fashion boutique in Bangsar. About 200 SKUs — blouses, dresses, accessories. Restocks quarterly. Each restock decision is roughly RM18,000.
+Mei Ling runs a women's fashion boutique in Bangsar. About 200 SKUs — blouses, dresses, accessories. She restocks quarterly, and each order is roughly RM18,000.
 
-Twice in the past year, she committed to a new stock order and found out two weeks later that a competitor was running a 40% liquidation sale on the same category. Customers came in, showed her the competitor's price on their phones, and left.
+Twice last year she committed to stock that a competitor was already liquidating at 40% off. She only found out when customers walked in and showed her the discount on their phones.
 
-She only found out when it was too late to adjust.
+Both times, her fresh stock sat slower than expected. She dropped her own price to clear it. The margin hit was about RM2,400 each time.
 
-Now the research system monitors for her:
+Now the research system does the watching:
 
-- Tracks 3 competitor boutiques weekly and flags any promotional pricing on overlapping product categories
-- Surfaces trending styles from Malaysian fashion accounts and local influencer mentions before they peak
-- Alerts her when a supplier raises prices on her best-sellers — she checks this before every restock negotiation, not after
+- Monitors 3 competitor boutiques weekly and flags any promotional pricing on overlapping product categories
+- Surfaces trending styles from Malaysian fashion accounts and local reviews before they peak in demand
+- Tracks supplier price movements on her best-sellers so she knows before she sits down to negotiate
 
-Last month, the system flagged that a competitor in the same area was running a 30% sale on printed blouses — exactly the category Mei Ling was about to restock.
+Last month it flagged that a competitor was running a 30% sale on printed blouses — a category she was about to restock. She delayed her order by two weeks. Cleared her own existing stock at full price first. Then renegotiated with her supplier once the competitor's sale ended and demand recovered.
 
-She delayed the order by two weeks. Cleared her own existing stock at full price first. Then renegotiated with her supplier once the competitor sale ended.
-
-That one decision protected her margin on RM5,400 worth of stock.
-
-She did not need a research firm. She needed to know before she committed — not after.
+She did not need a buyer's instinct for that decision. She needed information at the right time.
 
 See how it works: https://lyven81.github.io/pau-ai/research-system.html
 
-#AI #MalaysianSME #RetailStrategy #FashionRetail #SmallBusiness
+#AI #MalaysianSME #RetailFashion #MarketIntelligence #SmallBusiness

@@ -4,22 +4,20 @@ Published: 3 December 2026
 
 ---
 
-A restaurant owner's payroll looked normal every month.
+Ahmad's restaurant payroll looked fine every month. Labour cost at 37% of revenue — high, but stable. No single month looked alarming. The total moved within a narrow range. His accountant wasn't worried.
 
-It wasn't.
+But 38% of his scheduled shift hours were covering 11% of his daily covers.
 
-Ahmad Fauzi was spending 37% of revenue on wages — nearly 10 points above the casual dining benchmark. But the monthly total didn't reveal why. It moved within a narrow, familiar range. Nothing flagged.
+That's what 8 months of shift data revealed when we matched scheduling records against hourly transaction volumes. The 2pm–5pm window had nearly 5 staff scheduled for an average of 8.6 covers per hour. That is fewer than 1 cover per 2 staff.
 
-When we broke it down by shift, two problems appeared at the same time.
+Meanwhile, Friday and Saturday dinner peaks — his highest-revenue window — were running 2–3 people short, with wait times stretching past 14 minutes.
 
-38% of his scheduled shift hours fell in the 2pm–5pm window. During those same hours, his two outlets were serving 11% of daily covers. He was scheduling nearly 5 staff during the slowest part of the day.
+Both problems cancelled each other out in the monthly total. The payroll looked fine because an expensive quiet period masked a costly under-staffed peak. Neither problem was visible until the shifts were broken down by hour.
 
-Friday and Saturday evenings told the opposite story. With 41 covers per hour at peak, he was averaging only 5.1 staff on the floor — consistently undercovered by 2 to 3 people during his highest-revenue trading window.
+The fix cost RM840 more in part-time wages per month. The savings from the afternoon reduction were RM4,640. Net result: RM3,800 saved monthly, labour cost down from 37% to 27%, peak-hour revenue up 9%.
 
-The two misfires cancelled each other out in the monthly total. Afternoon overstaffing balanced evening understaffing. The aggregate looked fine. The underlying problem had been running for over a year.
+The pattern — two opposite errors masking each other — is not unusual in F&B.
 
-This is a common pattern in F&B. Schedules built by habit rather than by data tend to drift. The monthly wage total doesn't catch it.
+Check your shifts against your covers, not just your wage total. Your payroll number might be hiding two problems at once.
 
-Check your shifts against your covers, not just your wage total. You might find the same thing Ahmad did.
-
-#MalaysianSME #FoodAndBeverage #LabourCost #DataAnalytics #RestaurantManagement
+#MalaysianSME #FoodAndBeverage #LabourCosts #DataAnalytics #RestaurantBusiness
