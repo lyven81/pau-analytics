@@ -1,5 +1,16 @@
 # Publish Queue
 
+## Last Published — 30 November 2026
+
+**Slug:** holiday-demand-forecasting
+**Title:** How to Forecast Your December and CNY Peak: What 3 Years of Sales Data From a Malaysian Restaurant Reveals
+**Language:** English (EN)
+**Case Study:** holiday-demand-forecasting (new — created this week)
+**Blog URL:** https://www.pauanalytics.com/blog/holiday-demand-forecasting.html
+**Status:** Published (Week 49 — new case study created, blog published, LinkedIn teaser, insight post from staff-scheduling, Pau AI research-system solution and boutique use case added)
+
+---
+
 ## Last Published — 16 November 2026
 
 **Slug:** staff-scheduling

@@ -54,3 +54,5 @@
 2026-11-14 | whatsapp-agent/food-stall | usecase-spotlight
 2026-11-25 | analytics-agent | solution-showcase
 2026-11-28 | analytics-agent/kopitiam | usecase-spotlight
+2026-12-01 | research-system | solution-showcase
+2026-12-04 | research-system/boutique | usecase-spotlight

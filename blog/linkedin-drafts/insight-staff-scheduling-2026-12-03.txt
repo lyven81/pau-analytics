@@ -1,0 +1,25 @@
+THURSDAY — Pau Analytics Standalone Insight
+Case Study: staff-scheduling
+Published: 3 December 2026
+
+---
+
+A restaurant owner's payroll looked normal every month.
+
+It wasn't.
+
+Ahmad Fauzi was spending 37% of revenue on wages — nearly 10 points above the casual dining benchmark. But the monthly total didn't reveal why. It moved within a narrow, familiar range. Nothing flagged.
+
+When we broke it down by shift, two problems appeared at the same time.
+
+38% of his scheduled shift hours fell in the 2pm–5pm window. During those same hours, his two outlets were serving 11% of daily covers. He was scheduling nearly 5 staff during the slowest part of the day.
+
+Friday and Saturday evenings told the opposite story. With 41 covers per hour at peak, he was averaging only 5.1 staff on the floor — consistently undercovered by 2 to 3 people during his highest-revenue trading window.
+
+The two misfires cancelled each other out in the monthly total. Afternoon overstaffing balanced evening understaffing. The aggregate looked fine. The underlying problem had been running for over a year.
+
+This is a common pattern in F&B. Schedules built by habit rather than by data tend to drift. The monthly wage total doesn't catch it.
+
+Check your shifts against your covers, not just your wage total. You might find the same thing Ahmad did.
+
+#MalaysianSME #FoodAndBeverage #LabourCost #DataAnalytics #RestaurantManagement

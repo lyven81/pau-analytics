@@ -1,0 +1,27 @@
+MONDAY — Pau Analytics Blog Teaser
+Blog: How to Forecast Your December and CNY Peak: What 3 Years of Sales Data From a Malaysian Restaurant Reveals
+Published: 30 November 2026
+
+---
+
+Your December sales will spike. Your CNY sales will crash. Then — four days later — they will spike again.
+
+Most restaurant owners know this in general. Very few know the numbers.
+
+We analysed 3 years of daily sales data from a casual Chinese restaurant in Petaling Jaya. What came back was not a seasonal trend. It was a specific timing pattern — one that repeated every year with less than 5% variance.
+
+The drop before CNY is 44%. The spike four days later is 67%.
+
+Those two events happen within the same week. And they demand completely different preparation: different stock levels, different staffing, different ordering timelines.
+
+Managing them as a single "CNY period" means you are wrong in both directions at the same time. Over-ordered going in. Under-prepared for the recovery.
+
+The same thing happens in December — but the spike concentrates in weekday lunches, not weekends. If you are over-stocking for the Christmas weekend, you are preparing for the wrong days.
+
+This week's blog post walks through what 3 years of daily data revealed — and what the restaurant owner changed to cut food waste by 31% and recover 22% more revenue during CNY week.
+
+The pattern is there in your data too. You just need to look at it by day, not by month.
+
+Read the full post: https://www.pauanalytics.com/blog/holiday-demand-forecasting.html
+
+#MalaysianSME #FoodAndBeverage #DataAnalytics #PeakSeason #BusinessInsights

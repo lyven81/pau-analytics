@@ -1,0 +1,29 @@
+FRIDAY — Pau AI Use Case Spotlight
+Category: research-system / boutique
+Published: 4 December 2026
+
+---
+
+Mei Ling runs a women's fashion boutique in Bangsar. About 200 SKUs — blouses, dresses, accessories. Restocks quarterly. Each restock decision is roughly RM18,000.
+
+Twice in the past year, she committed to a new stock order and found out two weeks later that a competitor was running a 40% liquidation sale on the same category. Customers came in, showed her the competitor's price on their phones, and left.
+
+She only found out when it was too late to adjust.
+
+Now the research system monitors for her:
+
+- Tracks 3 competitor boutiques weekly and flags any promotional pricing on overlapping product categories
+- Surfaces trending styles from Malaysian fashion accounts and local influencer mentions before they peak
+- Alerts her when a supplier raises prices on her best-sellers — she checks this before every restock negotiation, not after
+
+Last month, the system flagged that a competitor in the same area was running a 30% sale on printed blouses — exactly the category Mei Ling was about to restock.
+
+She delayed the order by two weeks. Cleared her own existing stock at full price first. Then renegotiated with her supplier once the competitor sale ended.
+
+That one decision protected her margin on RM5,400 worth of stock.
+
+She did not need a research firm. She needed to know before she committed — not after.
+
+See how it works: https://lyven81.github.io/pau-ai/research-system.html
+
+#AI #MalaysianSME #RetailStrategy #FashionRetail #SmallBusiness

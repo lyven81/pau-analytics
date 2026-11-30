@@ -1,0 +1,26 @@
+TUESDAY — Pau AI Solution Showcase
+Category: research-system
+Published: 1 December 2026
+
+---
+
+Your December menu is set. Your ingredient orders are going in this week.
+
+But do you know what your suppliers are charging right now — versus what they charged last month?
+
+December is the season when ingredient costs move. Palm oil, fresh produce, protein — suppliers adjust prices when demand picks up. If you lock in your December menu pricing before you check, you are setting your margin based on last month's costs.
+
+Pau AI's research system tracks supplier price movements for you.
+
+It monitors the suppliers you name, flags any price change above your threshold within 24 hours, and surfaces competitor promotions in your category so you know when someone nearby is running a discount on the same items you sell.
+
+Before Christmas week: check if your two key protein suppliers have moved their price list.
+Before CNY orders go in: see whether a competitor is already clearing their excess stock at a discount — and whether you need to adjust your own positioning first.
+
+You don't have to call each supplier to find out. You don't have to discover a margin problem after the month closes.
+
+The system does the monitoring. You make the call.
+
+See the demo: https://lyven81.github.io/pau-ai/research-system.html
+
+#AI #MalaysianSME #FoodAndBeverage #PeakSeason #PricingStrategy
