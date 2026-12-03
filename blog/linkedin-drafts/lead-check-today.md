@@ -1,6 +1,6 @@
-# Lead Check — 2026-11-30
+# Lead Check — 2026-12-03
 
-**Run time:** 2026-11-30 (automated scheduled task)
+**Run time:** 2026-12-03 (automated scheduled task)
 **Status:** ⚠️ API UNREACHABLE
 
 ---
