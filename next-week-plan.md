@@ -1,49 +1,67 @@
-# Next Week Plan — Week 49 2026 (30 Nov – 6 Dec)
+# Next Week Plan — Week 50 2026 (7–13 Dec)
 
-**Generated:** 27 November 2026
-**Covers:** 30 Nov 2026 – 6 Dec 2026
+**Generated:** 4 December 2026
+**Covers:** 7 Dec 2026 – 13 Dec 2026
 
 ---
 
 ## Blog Post
 
-**Language:** English (EN)
-**Reason:** The alternating EN/ZH pattern calls for EN this week.
-  - Week 46: ZH (promotions-worth-it)
+**Language:** Mandarin (ZH)
+**Reason:** The alternating EN/ZH pattern calls for ZH this week.
   - Week 47: EN (staff-scheduling)
   - Week 48: ZH (platform-commission-costs)
-  - Week 49: EN ← next
+  - Week 49: EN (holiday-demand-forecasting)
+  - Week 50: ZH ← next
 
-**Status:** No case study currently queued. A new EN case study must be created.
+**Status:** No case study currently queued. A new ZH case study must be created.
 
-**Recommended topic direction:** December is a planning season for Malaysian SME owners — many are reviewing their year-end performance and thinking about Q1. A timely EN case study on one of these angles would align with that mindset and attract high-intent readers:
+**Recommended topic:** 年终盘点：你的产品到底哪个最赚钱？
+(Year-End Review: Which of Your Products Is Actually the Most Profitable?)
 
-Option A: **Holiday demand forecasting** — What sales data reveals about predicting your December and CNY peak. Sector: F&B or retail.
+**Rationale:**
+- December is when Malaysian SME owners review the year's performance and plan for Q1.
+- A ZH case study on true product profitability (gross margin vs. volume, hidden costs
+  vs. perceived best-sellers) is timely, practical, and addresses a pain point almost
+  every retail and F&B owner has but rarely quantifies.
+- It complements the Week 49 EN post on holiday demand forecasting — together they give
+  the December audience both "what will sell during the peak" and "what is actually
+  worth pushing to maximise year-end profit."
+- Sector fit: retail, F&B, or minimarket — broad audience within the existing reader base.
 
-Option B: **Year-end customer re-engagement** — How to identify lapsed customers and win them back before year-end. Sector: retail or services.
+**Alternative topic:** 年终员工表现回顾：哪些数据帮你做出决定？
+(Year-End Staff Review: What Data Should Guide Your Decisions?)
+- Also timely for December, particularly relevant for businesses that need to decide on
+  bonuses, contract renewals, or headcount changes before year-end.
 
-Option C: **Staff cost optimisation for peak season** — How to schedule and manage labour costs during the December rush without overstaffing. Sector: F&B or hospitality.
+**Recommended choice:** Option A (year-end product profitability, ZH) — higher commercial
+intent, broader appeal, and directly connected to the revenue-focused content Pau Analytics
+has been building throughout 2026.
 
-**Recommended choice:** Option A (holiday demand forecasting, EN) — most timely given it is now late November, directly actionable for business owners, and complements the recent F&B-focused ZH posts.
-
-**Publish date target:** Sunday 6 Dec 2026
+**Publish date target:** Sunday 13 Dec 2026
 
 ---
 
 ## LinkedIn Post
 
-**Post for Wednesday 4 Dec 2026:**
+**Post for Wednesday 11 Dec 2026:**
 - Draft: `blog-teaser-from-ratings-to-revenue-2026-05-04.txt` (oldest queued blog teaser)
-- Action: Schedule in Buffer by Monday 2 Dec. Adjust caption if needed to match current voice.
+- Action: Schedule in Buffer by Monday 9 Dec. Review caption and adjust tone if needed.
 
 ---
 
 ## Content Gap Risk
 
-No new case study is confirmed for Week 49. If a new case study is not commissioned or written by Friday 29 Nov, the weekly publishing cadence will break for the first time. Prioritise this.
+No new ZH case study is confirmed for Week 50. Commission or write the case study
+by Friday 5 Dec to maintain the weekly publishing cadence.
+
+If the case study is not ready, an alternative is to publish a Mandarin version of
+an existing EN case study (e.g. holiday-demand-forecasting ZH, or is-your-pricing-right ZH)
+to bridge the gap without breaking the weekly schedule.
 
 ---
 
 ## Lead Tracking
 
-Lead API access remains blocked. Restore API connectivity before the Week 49 report to include lead data in next week's review.
+Lead API access remains blocked. Check leads manually via browser and restore
+API access to resume automated weekly lead reporting.
