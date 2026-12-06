@@ -1,6 +1,6 @@
-# Lead Check — 2026-12-04
+# Lead Check — 2026-12-06
 
-**Run time:** 2026-12-04 (automated scheduled task)
+**Run time:** 2026-12-06 (automated scheduled task)
 **Status:** ⚠️ API UNREACHABLE
 
 ---
@@ -39,7 +39,7 @@ The outbound proxy used by this remote Claude Code session does not allow connec
 
 ## To Fix the Automated Check
 
-The Railway app URL is blocked by the Claude Code remote session's egress proxy. To allow it, you would need to whitelist `web-chat-lead-manager-production.up.railway.app` in the session's network policy settings at https://code.claude.com.
+The Railway app URL is blocked by the Claude Code remote session's egress proxy. To allow it, you need to whitelist `web-chat-lead-manager-production.up.railway.app` in the session's network policy at https://code.claude.com/docs/en/claude-code-on-the-web.
 
 ---
 
