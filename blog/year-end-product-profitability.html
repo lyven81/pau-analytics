@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>年终盘点：你的产品到底哪个最赚钱？ | Pau Analytics Blog</title>
+  <link rel="canonical" href="https://www.pauanalytics.com/blog/year-end-product-profitability.html" />
+  <meta name="description" content="卖得最多的产品，不一定是赚得最多的。一家杂货店12个月的数据揭示：销量前五的品类只贡献了18%毛利润，而高毛利产品被压在货架角落。三个调整让每月毛利提升RM1,840。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .post-body { font-size: 1.05rem; color: var(--text); line-height: 1.85; }
+    .post-body h2 { font-size: 1.5rem; color: var(--brown); margin: 2rem 0 0.75rem; }
+    .post-body h3 { font-size: 1.15rem; color: var(--brown); margin: 1.5rem 0 0.6rem; }
+    .post-body p { margin-bottom: 1.25rem; }
+    .post-body ul, .post-body ol { margin: 0 0 1.25rem 1.5rem; }
+    .post-body li { margin-bottom: 0.5rem; line-height: 1.75; }
+    .post-body strong { color: var(--brown); }
+    .post-body blockquote {
+      border-left: 3px solid var(--gold);
+      padding: 0.75rem 1.5rem;
+      margin: 1.5rem 0;
+      background: var(--alt);
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      color: var(--brown-mid);
+    }
+    .post-cta {
+      margin-top: 2.5rem;
+      padding: 2rem;
+      background: var(--alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      text-align: center;
+    }
+    .post-cta p { font-size: 0.95rem; color: var(--muted); margin-bottom: 1rem; }
+    .cta-form { display: flex; flex-direction: column; gap: 0.75rem; max-width: 420px; margin: 0 auto; }
+    .cta-form input {
+      padding: 0.75rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color 0.25s ease;
+    }
+    .cta-form input:focus { outline: none; border-color: var(--gold); }
+    .cta-form input::placeholder { color: #aaa; }
+    .cta-link {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      background: var(--gold);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background 0.25s ease, transform 0.25s ease;
+    }
+    .cta-link:hover { background: var(--gold-hover); transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+
+<div class="sticky-header">
+  <div class="navbar">
+    <div class="nav-brand">Pau <span>Analytics</span></div>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../data-analytics.html">Case Studies</a>
+      <a href="index.html" class="active">Blog</a>
+      <a href="../pricing.html">Pricing</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero-medium">
+  <div class="container">
+    <span class="section-tag">产品盈利分析</span>
+    <h1 style="margin-top:0.75rem;">年终盘点：你的产品到底哪个最赚钱？</h1>
+    <p style="margin-top:0.5rem; font-size:0.9rem; color:rgba(255,255,255,0.55);">2026年12月7日发布</p>
+  </div>
+</section>
+
+<!-- POST BODY -->
+<section class="section section-cream">
+  <div class="container">
+    <article class="post-body">
+
+      <p>年底了。很多零售店和杂货店老板开始做年度盘点：数库存、核成本、算一算今年到底赚了多少。这个时候，大多数人看的是总营业额。</p>
+
+      <p>但有一个更重要的问题，大部分人没有认真算过：<strong>你卖得最多的产品，真的是赚得最多的吗？</strong></p>
+
+      <p>答案，往往不是。</p>
+
+      <h2>卖得最多的，不是赚得最多的</h2>
+
+      <p>蕉赖一家杂货店老板陈美华，经营了九年，店里有 85 个 SKU。她最清楚哪些东西卖得快——方便面、矿泉水、鸡蛋、白米、白糖。这五样几乎每天都要补货，是她心目中最重要的产品。</p>
+
+      <p>年底她请 Pau Analytics 帮她做一次完整的数据盘点。结果让她意外。</p>
+
+      <p>这五类销量最高的产品，合计占全年总销售额的 <strong>41%</strong>。但平均毛利率只有 <strong>8%</strong>，全年毛利贡献只有 <strong>18%</strong>。</p>
+
+      <p>用简单的话说：将近一半的营业额，只带来五分之一不到的利润。</p>
+
+      <h2>高毛利产品被压在角落</h2>
+
+      <p>那钱从哪里来？分析显示，另一批产品才是真正的利润来源：</p>
+
+      <ul>
+        <li>即溶特级白咖啡（单包）：毛利率 <strong>36%</strong></li>
+        <li>辣椒酱小包装：毛利率 <strong>34%</strong></li>
+        <li>蜜饯、干果零食：毛利率 <strong>31%</strong></li>
+        <li>什锦饼干礼盒：毛利率 <strong>29%</strong></li>
+        <li>节庆零食组合包：毛利率 <strong>33%</strong></li>
+      </ul>
+
+      <p>这 5 类产品销售额合计只占 <strong>12%</strong>，却贡献了全年毛利润的 <strong>27%</strong>。</p>
+
+      <p>问题是，这些高毛利产品全都摆在不显眼的位置。即溶白咖啡在最高层角落，蜜饯被方便面促销堆头遮住，节庆零食只在节日前后才移到正面。货架空间的分配，完全没有反映产品的利润价值。</p>
+
+      <h2>有两样产品在亏钱</h2>
+
+      <p>分析还发现一个更直接的问题：方便面品类里，有两个 SKU 的售价低于保本点。</p>
+
+      <p>陈美华长期把这两款面定价比附近超市低 RM0.10，作为引流用途。这两款合计占方便面总销量的 44%，但每卖一包实际亏损约 RM0.08，全年合计亏损约 <strong>RM2,200</strong>。</p>
+
+      <p>她以为在做生意，其实在补贴顾客进门。</p>
+
+      <blockquote>销量高，不代表在赚钱。有时候，卖得越多，亏得越多。</blockquote>
+
+      <h2>三个调整，每月多出 RM1,840</h2>
+
+      <p>Pau Analytics 建议三个方向：</p>
+
+      <p><strong>一，停止为亏损 SKU 促销。</strong>两款亏损方便面调整至保本价以上，或缩减库存，不再作为主推品。</p>
+
+      <p><strong>二，高毛利产品换到好位置。</strong>即溶白咖啡移至视线平行区域，蜜饯移至收银台旁，节庆零食常态化陈列，不只节假日才摆出来。</p>
+
+      <p><strong>三，促销只针对毛利率 25% 以上的产品。</strong>即溶咖啡、辣椒酱、节庆零食——折后仍有空间。方便面、白米维持正常定价，不参与折扣。</p>
+
+      <p>三个月后，陈美华的总营业额基本持平（下降 2.3%），但每月毛利润上升了 <strong>RM1,840</strong>，涨幅约 <strong>14%</strong>。</p>
+
+      <h2>年底是回答这个问题的最好时机</h2>
+
+      <p>12 个月的数据都在手。这是一年里最好的时机问一个关键问题：你的产品里，有没有哪些东西是在消耗资源、却没有对应回报的？</p>
+
+      <p>这不需要复杂的系统。只要有收银记录和进货成本，这个分析就可以做。</p>
+
+      <p>完整的分析过程，可以参考<a href="../case-study/year-end-product-profitability.html">相关案例研究</a>。</p>
+
+      <!-- CTA to WhatsApp (Channel B lead capture) -->
+      <div class="post-cta">
+        <p>想知道你的产品里，哪些在赚钱，哪些在拖后腿？告诉我们你的情况，我们一起来看看数据能说什么。</p>
+        <div class="cta-form">
+          <input type="text" id="cta-name" placeholder="您的姓名（可选）" />
+          <input type="text" id="cta-challenge" placeholder="您目前最大的业务困扰 *" />
+          <button class="cta-link" onclick="submitBlogCTA('year-end-product-profitability', 'zh')">WhatsApp 联系我们 &#x2192;</button>
+        </div>
+      </div>
+
+    </article>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<section class="section-gold cta-strip">
+  <div class="container">
+    <h2>这篇文章对您有帮助吗？</h2>
+    <p>浏览案例研究，了解如何将数据分析应用于真实的业务问题。</p>
+    <a href="../data-analytics.html" class="btn btn-dark">查看我们的案例研究</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="brand-name">Pau <span>Analytics</span></div>
+      <p class="tagline">&#8220;Every decision deserves better data.&#8221;</p>
+      <p>Data analytics consulting for Malaysian SMEs &#8212; reports, dashboards, and AI assistants.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Work</h5>
+      <ul>
+        <li><a href="../data-analytics.html">Case Studies</a></li>
+        <li><a href="index.html">Blog</a></li>
+        <li><a href="../pricing.html">Pricing</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../faq.html">FAQ</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="https://lyven81.github.io/pau-ai/" target="_blank">Pau AI &#x2197;</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&#169; 2025 Pau Analytics</span>
+    <span><a href="../privacy-policy.html">Privacy Policy</a></span>
+  </div>
+</footer>
+
+<script>
+async function submitBlogCTA(slug, lang) {
+  const nameEl = document.getElementById('cta-name');
+  const challengeEl = document.getElementById('cta-challenge');
+  const name = (nameEl ? nameEl.value.trim() : '') || 'Visitor';
+  const challenge = (challengeEl ? challengeEl.value.trim() : '');
+  if (!challenge) {
+    challengeEl && challengeEl.focus();
+    return;
+  }
+
+  const btn = document.querySelector('.post-cta .cta-link');
+  if (btn) { btn.disabled = true; btn.textContent = lang === 'zh' ? '提交中...' : 'Sending...'; }
+
+  var msg;
+  if (lang === 'zh') {
+    msg = '[CH-B: ' + slug + ']\n姓名：' + name + '\n我最大的困扰：' + challenge;
+  } else {
+    msg = '[CH-B: ' + slug + ']\nName: ' + name + '\nMy biggest challenge: ' + challenge;
+  }
+  window.open('https://wa.me/60149207099?text=' + encodeURIComponent(msg), '_blank');
+  if (btn) {
+    btn.disabled = false;
+    btn.textContent = lang === 'zh' ? 'WhatsApp 联系我们 →' : 'Chat with Us on WhatsApp →';
+  }
+}
+</script>
+
+</body>
+</html>

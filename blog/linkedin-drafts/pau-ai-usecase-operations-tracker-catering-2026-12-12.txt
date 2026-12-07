@@ -1,0 +1,19 @@
+Faridah runs a catering business in Shah Alam. She handles 8 to 12 events a month — office lunches, school dinners, corporate functions.
+
+Every event needs the right supplies packed, the right staff assigned, and the right quantities cooked. When one of those breaks down, the event does too.
+
+For two years, her coordination system was WhatsApp group messages and a shared spreadsheet nobody consistently updated. Last-minute calls. Forgotten items. Staff showing up at the wrong venue.
+
+She set up Pau AI's Operations Tracker for her business. Here is what it does:
+
+- When an event is confirmed, the system auto-generates a checklist: ingredients needed by quantity, packaging materials, assigned staff with roles, delivery time and venue.
+- Each team member receives their task list via WhatsApp. They check off items as completed and flag any issues.
+- Faridah gets a summary before each event: what is ready, what is missing, who is confirmed.
+
+Before the December year-end function season, she ran the tracker for three months. Last-minute calls dropped from an average of 11 per event to 3. One sous chef was flagged as consistently incomplete on prep tasks — something she had suspected but never had data to confirm.
+
+She went into December's peak season knowing exactly where her gaps were.
+
+See how it works: https://lyven81.github.io/pau-ai/operations-tracker.html
+
+#AI #MalaysianSME #CateringBusiness #OperationsManagement #PauAI

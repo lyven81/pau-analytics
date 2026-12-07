@@ -1,5 +1,16 @@
 # Publish Queue
 
+## Last Published — 7 December 2026
+
+**Slug:** year-end-product-profitability
+**Title:** 年终盘点：你的产品到底哪个最赚钱？
+**Language:** Mandarin (ZH)
+**Case Study:** year-end-product-profitability (new — created this week)
+**Blog URL:** https://www.pauanalytics.com/blog/year-end-product-profitability.html
+**Status:** Published (Week 50 — new case study created, blog published, LinkedIn teaser, insight post from holiday-demand-forecasting, Pau AI operations-tracker solution and catering use case added)
+
+---
+
 ## Last Published — 30 November 2026
 
 **Slug:** holiday-demand-forecasting

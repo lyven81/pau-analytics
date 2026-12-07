@@ -1,0 +1,19 @@
+Your staff just told you the supplies ran out. Again.
+
+You ordered enough last week. But nobody tracked what was used, what was wasted, and what was moved to the wrong location. By the time you found out, you had a gap in the middle of a busy service.
+
+This is an operations problem. And it repeats every week because nobody has the time to log it properly.
+
+Pau AI's Operations Tracker is built for exactly this.
+
+It tracks your daily operational data — inventory levels, task completion, staff assignments, and shift handovers — in one place. Your team updates it through WhatsApp. No app to install, no training needed.
+
+What it does:
+
+It records stock usage against each shift, so you can see which sessions drain which supplies fastest. It flags when any item drops below your set threshold and sends a restock reminder before you run out. It logs task completions by staff member, so you can see what actually happened during each shift — not just what was supposed to happen.
+
+Restaurant owners, catering operators, minimarket chains — any business where daily operations depend on people doing the right things in the right order uses this to close the gap between what they planned and what actually happened.
+
+See the demo: https://lyven81.github.io/pau-ai/operations-tracker.html
+
+#AI #MalaysianSME #OperationsManagement #SmallBusiness #PauAI
