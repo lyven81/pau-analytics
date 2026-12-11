@@ -1,67 +1,41 @@
-# Next Week Plan — Week 50 2026 (7–13 Dec)
+# Next Week Plan — Week 51 (14–20 Dec 2026)
 
-**Generated:** 4 December 2026
-**Covers:** 7 Dec 2026 – 13 Dec 2026
+## Recommended Blog Post
 
----
+**Topic:** Year-End Customer Retention: Which Customers Are Worth Keeping Going Into 2027?
+**Suggested slug:** year-end-customer-retention
+**Language:** English (EN)
+**Target publish date:** Sunday 20 Dec 2026
+**Sector:** Retail or F&B
 
-## Blog Post
+## Why This Topic
 
-**Language:** Mandarin (ZH)
-**Reason:** The alternating EN/ZH pattern calls for ZH this week.
-  - Week 47: EN (staff-scheduling)
-  - Week 48: ZH (platform-commission-costs)
-  - Week 49: EN (holiday-demand-forecasting)
-  - Week 50: ZH ← next
+The last two weeks covered year-end analytics from two angles:
+- Week 49 (EN): holiday demand forecasting — "what will sell at peak"
+- Week 50 (ZH): year-end product profitability — "which products are actually profitable"
 
-**Status:** No case study currently queued. A new ZH case study must be created.
+Week 51 completes the year-end trilogy with a customer lens: "which customers are worth keeping."
 
-**Recommended topic:** 年终盘点：你的产品到底哪个最赚钱？
-(Year-End Review: Which of Your Products Is Actually the Most Profitable?)
+December and January are when Malaysian SMEs decide where to put their loyalty budget.
+An EN case study showing how 12 months of purchase data can segment customers into
+"worth re-engaging," "worth rewarding," and "low ROI" gives the English-speaking audience
+a timely, actionable framework — directly tied to decisions they are making right now.
 
-**Rationale:**
-- December is when Malaysian SME owners review the year's performance and plan for Q1.
-- A ZH case study on true product profitability (gross margin vs. volume, hidden costs
-  vs. perceived best-sellers) is timely, practical, and addresses a pain point almost
-  every retail and F&B owner has but rarely quantifies.
-- It complements the Week 49 EN post on holiday demand forecasting — together they give
-  the December audience both "what will sell during the peak" and "what is actually
-  worth pushing to maximise year-end profit."
-- Sector fit: retail, F&B, or minimarket — broad audience within the existing reader base.
+This also sets up a natural ZH follow-up in Week 52 or early 2027 on the same theme
+for the Mandarin-speaking audience.
 
-**Alternative topic:** 年终员工表现回顾：哪些数据帮你做出决定？
-(Year-End Staff Review: What Data Should Guide Your Decisions?)
-- Also timely for December, particularly relevant for businesses that need to decide on
-  bonuses, contract renewals, or headcount changes before year-end.
+## Alternative Topic
 
-**Recommended choice:** Option A (year-end product profitability, ZH) — higher commercial
-intent, broader appeal, and directly connected to the revenue-focused content Pau Analytics
-has been building throughout 2026.
+**"What 12 Months of Sales Data Reveals About Seasonal Patterns in Malaysian Retail"**
+- Broader annual view connecting the holiday forecasting and year-end profitability themes
+- Good if the customer-retention topic has already been used or is in the blog index
 
-**Publish date target:** Sunday 13 Dec 2026
+## LinkedIn Post (Wednesday 18 Dec 2026)
 
----
+- Next unposted: `blog-teaser-from-ratings-to-revenue-2026-05-04.txt`
+- Confirm whether this was posted on Wed 11 Dec before scheduling again
+- Schedule in Buffer by Mon 15 Dec
 
-## LinkedIn Post
+## Action Required
 
-**Post for Wednesday 11 Dec 2026:**
-- Draft: `blog-teaser-from-ratings-to-revenue-2026-05-04.txt` (oldest queued blog teaser)
-- Action: Schedule in Buffer by Monday 9 Dec. Review caption and adjust tone if needed.
-
----
-
-## Content Gap Risk
-
-No new ZH case study is confirmed for Week 50. Commission or write the case study
-by Friday 5 Dec to maintain the weekly publishing cadence.
-
-If the case study is not ready, an alternative is to publish a Mandarin version of
-an existing EN case study (e.g. holiday-demand-forecasting ZH, or is-your-pricing-right ZH)
-to bridge the gap without breaking the weekly schedule.
-
----
-
-## Lead Tracking
-
-Lead API access remains blocked. Check leads manually via browser and restore
-API access to resume automated weekly lead reporting.
+Run the `content-scheduler` skill to commission the EN case study and confirm the topic.
