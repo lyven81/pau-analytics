@@ -58,3 +58,5 @@
 2026-12-04 | research-system/boutique | usecase-spotlight
 2026-12-09 | operations-tracker | solution-showcase
 2026-12-12 | operations-tracker/catering | usecase-spotlight
+2026-12-14 | campaign-manager | solution-showcase
+2026-12-14 | campaign-manager/florist | usecase-spotlight

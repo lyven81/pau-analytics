@@ -1,5 +1,16 @@
 # Publish Queue
 
+## Last Published — 14 December 2026
+
+**Slug:** year-end-customer-retention
+**Title:** Year-End Customer Retention: Which Customers Are Worth Keeping Going Into 2027?
+**Language:** English (EN)
+**Case Study:** understanding-customer-value (re-angled for year-end retention planning)
+**Blog URL:** https://www.pauanalytics.com/blog/year-end-customer-retention.html
+**Status:** Published (Week 51 — blog published, Monday LinkedIn teaser, Thursday insight from year-end-product-profitability, Pau AI campaign-manager solution and florist use case added)
+
+---
+
 ## Last Published — 7 December 2026
 
 **Slug:** year-end-product-profitability

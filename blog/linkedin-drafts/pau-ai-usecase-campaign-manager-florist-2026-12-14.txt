@@ -1,0 +1,22 @@
+Faridah runs a florist in Ampang. December is her busiest month — Christmas arrangements, year-end corporate orders, early CNY bookings. Every year she runs a "December bundle" promotion and every year she's not sure if it actually paid off.
+
+Last year the bundle moved 40% more bouquets than her regular week. But she also gave a 20% discount on every single one — including the corporate orders that would have come in at full price regardless.
+
+She was giving away margin to customers who didn't need the offer.
+
+Pau AI's Campaign Manager changed how she plans her December campaigns now.
+
+Before the promotion launches, it segments her customer list:
+- Corporate accounts who re-order every December at full price → excluded from discount
+- Walk-in retail customers who went quiet after March → targeted with the bundle offer
+- New customers from last year's holiday spike → offered an early-bird CNY arrangement deal
+
+During the campaign, it tracks which offer each customer used and whether they were a new buyer, a returning one, or a regular who took the discount anyway.
+
+After the campaign closes, Faridah gets a clear breakdown: how much margin the discount actually cost, how many lapsed customers came back, and which offer type drove the best outcome per ringgit spent.
+
+This December she's running three targeted offers instead of one blanket promotion.
+
+See how it works: https://lyven81.github.io/pau-ai/campaign-manager.html
+
+#AI #MalaysianSME #FloristBusiness #CampaignManagement #PauAI

@@ -1,0 +1,17 @@
+You ran a promotion last month. Do you actually know if it worked?
+
+Not the revenue number. The real question: did it bring in new customers, re-activate old ones, or just give a discount to people who would have bought anyway?
+
+Most Malaysian SME owners can't answer that. Not because they don't care — but because pulling the data, matching it to customer records, and comparing it to a baseline takes hours they don't have.
+
+Pau AI's Campaign Manager handles that for you.
+
+It tracks every promotion you run — by channel, by customer segment, and by outcome. When a campaign ends, it tells you which offers actually moved behaviour and which ones just cost you margin. It segments customers by how they responded: new buyers acquired, lapsed buyers reactivated, regulars who took the discount but would have bought anyway.
+
+For December and CNY planning, that matters. You're about to decide which promotions to run and how much to spend. Campaign Manager lets you base that decision on what has worked before — not on gut feel.
+
+Retailers, F&B operators, and service businesses across Malaysia use it to run tighter campaigns with clearer results.
+
+See the demo: https://lyven81.github.io/pau-ai/campaign-manager.html
+
+#AI #MalaysianSME #CampaignManagement #MarketingAnalytics #PauAI
