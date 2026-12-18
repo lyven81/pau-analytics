@@ -1,41 +1,37 @@
-# Next Week Plan — Week 51 (14–20 Dec 2026)
+# Next Week Plan — Week 52 (21–27 Dec 2026)
 
 ## Recommended Blog Post
 
-**Topic:** Year-End Customer Retention: Which Customers Are Worth Keeping Going Into 2027?
-**Suggested slug:** year-end-customer-retention
-**Language:** English (EN)
-**Target publish date:** Sunday 20 Dec 2026
-**Sector:** Retail or F&B
+**Topic:** 新年前，哪些老客户值得主动联系？(Year-end customer retention, Mandarin angle)
+**Suggested slug:** year-end-customer-retention-zh
+**Language:** Mandarin (ZH)
+**Target publish date:** Monday 21 Dec 2026 (Sunday 27 Dec at the latest)
+**Sector:** Retail or F&B, ahead of CNY 2027 (6 Feb)
 
 ## Why This Topic
 
-The last two weeks covered year-end analytics from two angles:
-- Week 49 (EN): holiday demand forecasting — "what will sell at peak"
-- Week 50 (ZH): year-end product profitability — "which products are actually profitable"
+- Language alternation: Week 50 ZH, Week 51 EN, so Week 52 is ZH.
+- The EN retention post (published 14 Dec) completed the year-end trilogy; a ZH version gives the
+  Mandarin-speaking audience the customer-retention lens, and the Week 50 ZH post covered only products.
+- Timing: the weeks before CNY are when SMEs decide which past customers to contact for reunion-season
+  orders, so a "who to re-engage before CNY" angle is more actionable than a straight translation.
 
-Week 51 completes the year-end trilogy with a customer lens: "which customers are worth keeping."
+## Lead Data Caveat
 
-December and January are when Malaysian SMEs decide where to put their loyalty budget.
-An EN case study showing how 12 months of purchase data can segment customers into
-"worth re-engaging," "worth rewarding," and "low ROI" gives the English-speaking audience
-a timely, actionable framework — directly tied to decisions they are making right now.
-
-This also sets up a natural ZH follow-up in Week 52 or early 2027 on the same theme
-for the Mandarin-speaking audience.
+The lead API has been unreachable (HTTP 403, network policy) since 22 Nov, so no blog_slug data
+could be checked. This recommendation is based on seasonality and the language cadence,
+not on lead performance. If leads show a proven slug (2+ leads), prefer a follow-up on it.
 
 ## Alternative Topic
 
-**"What 12 Months of Sales Data Reveals About Seasonal Patterns in Malaysian Retail"**
-- Broader annual view connecting the holiday forecasting and year-end profitability themes
-- Good if the customer-retention topic has already been used or is in the blog index
+A ZH companion to a past EN post on loyalty (e.g. loyal-customer-patterns or high-value-customers) with a CNY angle.
 
-## LinkedIn Post (Wednesday 18 Dec 2026)
+## LinkedIn
 
-- Next unposted: `blog-teaser-from-ratings-to-revenue-2026-05-04.txt`
-- Confirm whether this was posted on Wed 11 Dec before scheduling again
-- Schedule in Buffer by Mon 15 Dec
+- Next unposted blog teaser by date: `blog-teaser-from-ratings-to-revenue-2026-05-04.txt`
+- Timelier option: `blog-teaser-year-end-customer-retention-2026-12-14.txt`
+- Start posted-log.txt tracking so future reports can show what has gone out.
 
 ## Action Required
 
-Run the `content-scheduler` skill to commission the EN case study and confirm the topic.
+Run `content-scheduler` to commission the ZH case study, or reply to override the topic.
