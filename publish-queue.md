@@ -1,5 +1,15 @@
 # Publish Queue
 
+## Last Published — 21 December 2026
+
+**Slug:** year-end-customer-retention-zh
+**Title:** 农历新年前，哪些老客户值得您主动联系？
+**Language:** Mandarin (ZH)
+**Case Study:** understanding-customer-value (re-angled for pre-CNY customer contact planning; no new case study created)
+**Blog URL:** https://www.pauanalytics.com/blog/year-end-customer-retention-zh.html
+**Status:** Published (Week 52 — ZH blog, Monday LinkedIn teaser, Thursday insight from predicting-holiday-peaks, Pau AI coach-evaluation solution added; Friday use case spotlight skipped: Pau AI templates not available in this environment and all 3 coach-evaluation use cases already spotlighted)
+
+---
 ## Last Published — 14 December 2026
 
 **Slug:** year-end-customer-retention

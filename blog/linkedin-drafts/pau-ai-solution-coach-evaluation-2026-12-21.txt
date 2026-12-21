@@ -1,0 +1,17 @@
+Your best coach and your weakest coach look the same on the monthly report.
+
+Both ran the same number of sessions. Both show up in the same revenue line. The difference only shows up later, when students quietly do not renew.
+
+New Year is when most tuition centres, fitness studios and sports academies see enrolment decisions. Parents pick the next term. Members decide whether to sign up for another package. That is the worst time to find out one class has been losing people since October.
+
+Pau AI's Coach Evaluation system tracks each coach separately: student renewal rate, when students drop out during a term, progression against milestones, and parent or member ratings collected every week instead of once a year.
+
+It puts one coach's numbers next to another's, so a gap shows up while there is still time to act. A conversation, a shared lesson plan or a peer observation is easier in December than after the term has ended.
+
+It works for tuition centres, fitness studios, sports academies and any business where the quality of one coach decides whether people stay.
+
+Before the new term starts, do you know which of your coaches is keeping students, and which one is losing them?
+
+See the demo: https://lyven81.github.io/pau-ai/coach-evaluation.html
+
+#AI #MalaysianSME #CoachingBusiness #TuitionCentre #FitnessStudio #PauAI
