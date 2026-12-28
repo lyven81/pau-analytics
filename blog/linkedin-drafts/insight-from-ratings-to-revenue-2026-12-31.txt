@@ -1,0 +1,17 @@
+A Shopee product with 10,000 ratings sold about 10 times more than one with 1,000.
+
+That is not the surprising part.
+
+Most sellers assume sales and ratings grow side by side. In our data they did not. Sales sped up as the ratings built.
+
+We looked at sales and rating data across the full catalogue of a Malaysian e-commerce shop. Products under 1,000 ratings grew slowly. Once a product crossed 1,000 ratings, average sales jumped to around 2,400 units. Products that reached 10,000 ratings averaged about 23,000 units.
+
+Ten times the ratings. Nearly ten times the units. And the match between the two was almost one-to-one.
+
+So the shop changed what it chased. Instead of spreading the promotion budget evenly, it pushed products toward the next ratings milestone, using small discounts and follow-up messages after each purchase.
+
+If you sell online, list your products by number of ratings. Then ask which ones are sitting just below a milestone, and what it would cost to push them over.
+
+Ratings are not decoration. They are a leading signal of what will sell next.
+
+#Ecommerce #Shopee #MalaysianSME #DataAnalytics #PauAnalytics

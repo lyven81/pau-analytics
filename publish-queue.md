@@ -1,5 +1,16 @@
 # Publish Queue
 
+## Last Published — 28 December 2026
+
+**Slug:** new-year-pricing-review
+**Title:** Is Your Pricing Right for 2027? A New-Year Price Review for Malaysian Cafés and Restaurants
+**Language:** English (EN)
+**Case Study:** is-your-pricing-right (re-angled for January price decisions; no new case study created)
+**Blog URL:** https://www.pauanalytics.com/blog/new-year-pricing-review.html
+**Status:** Published (Week 53 — EN blog, Monday LinkedIn teaser, Thursday insight from from-ratings-to-revenue, Pau AI booking-system solution added; Friday use case spotlight skipped: Pau AI templates not available in this environment, so no unspotlighted use case could be verified)
+
+---
+
 ## Last Published — 21 December 2026
 
 **Slug:** year-end-customer-retention-zh

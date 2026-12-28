@@ -1,0 +1,23 @@
+TUESDAY — Pau AI Solution Showcase
+Category: booking-system
+Published: 29 December 2026
+
+---
+
+It is the week before New Year. Your phone is full of messages and nobody has time to answer them.
+
+Year-end is when service businesses get the most booking enquiries. Customers want a haircut before the dinner, a dental check before the new insurance year, a car service before the balik kampung drive. They message at night. They message on Sunday. If nobody replies, they book somewhere else.
+
+The Pau AI Booking System answers for you.
+
+A customer WhatsApps asking for a slot next Friday afternoon. The system checks your live calendar, applies your peak-hour and public holiday pricing, and sends back a confirmed booking. It also sends a reminder the day before, so fewer people forget to turn up.
+
+No double-bookings. No morning catch-up. No customer waiting until Monday for an answer.
+
+It suits any appointment-based business: salons, barbershops, spas, dental clinics, tuition centres and car workshops.
+
+Before the January rush starts, check how many enquiries you answered after 6pm last week. That number is what you are losing.
+
+See the demo: https://lyven81.github.io/pau-ai/booking-system.html
+
+#AI #MalaysianSME #BookingSystem #ServiceBusiness #PauAI
